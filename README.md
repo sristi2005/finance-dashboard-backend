@@ -24,7 +24,7 @@ A clean and simple backend for a finance dashboard system demonstrating fundamen
 - **Authentication**: Authentication is explicitly mocked via HTTP headers according to the requirements of keeping the setup simple. To authenticate yourself as a specific role for endpoint testing, attach the `X-User-Role` header to your request (e.g. `X-User-Role: admin`).
 - **Roles Implemented**:
   - `admin`: Full configuration access. Can view/create users, and perform full CRUD on records.
-  - `analyst`: Can merely view records and retrieve dashboard summary aggregations.
+  - `analyst`: Can view records and retrieve dashboard summary aggregations.
   - `viewer`: Can only view records, but not the dashboard summaries nor configure users.
 - **Seeding**: Upon running the server for the first time, a local database `finance.db` is built inside the `models` folder and pre-seeded with some example users.
 
